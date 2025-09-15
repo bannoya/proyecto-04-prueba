@@ -6,8 +6,9 @@ function App() {
 
   return (
     <>
-     <h1>hola React!</h1> 
-     <p>soy budi</p>
+     <h1>Hola React!</h1> 
+     <p>Soy Budi</p>
+     <p>Primera pueba en React</p>
     </>
   )
 }
